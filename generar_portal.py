@@ -1,6 +1,7 @@
 """Genera las cuatro páginas del portal a partir de datos/noticias.json."""
 from pathlib import Path
 import json
+import base64
 from html import escape as e
 from datetime import date, datetime, timezone, timedelta
 
@@ -8,8 +9,8 @@ UPDATED = datetime.now(timezone(timedelta(hours=-5))).strftime('%d/%m/%Y · %H:%
 
 ROOT = Path(__file__).resolve().parent
 SECCIONES = {
-    'cultivos': ('Desempeño de cultivos', 'Resumen semanal de producción, precios, abastecimiento y comercio agrícola.', 'Semanal'),
-    'midagri': ('Sector MIDAGRI', 'Resumen semanal de acciones, programas y entidades del sector agrario.', 'Semanal'),
+    'cultivos': ('Desempeño de cultivos', 'Resumen diario de producción, precios, abastecimiento y comercio agrícola.', 'Diario'),
+    'midagri': ('Sector MIDAGRI', 'Resumen diario de acciones, programas y entidades del sector agrario.', 'Diario'),
     'fen': ('FEN y eventos meteorológicos', 'Seguimiento diario de bloqueos de carreteras, huaicos, precipitaciones, granizadas, nevadas y temperaturas máximas.', 'Diario'),
 }
 CULTIVOS = 'Limón, arroz, papa, cebolla, ajo, zanahoria, tomate, choclo, camote, arveja grano verde, olluco, yuca, mandarina, naranja, manzana, piña, papaya, plátano, arándano, uva, palta, espárrago, café, cacao y mango.'
@@ -29,13 +30,15 @@ def generate():
     cards = ''
     for number,(key,(title,desc,freq)) in enumerate(SECCIONES.items(),1):
         section=data[key]
+        section['periodo']='Última noticia disponible: '+date.fromisoformat(max(n['fecha'] for n in section['noticias'])).strftime('%d/%m/%Y') if section['noticias'] else 'Sin noticias incorporadas'
         notes=sorted(section['noticias'],key=lambda n:n['fecha'],reverse=True)
         previews=''.join(f'<li>{e(n["titulo"])}</li>' for n in notes[:3])
         summary=f'<ul class="titulares">{previews}</ul>' if notes else '<p class="pendiente">Sin reporte diario incorporado. Pendiente de revisión y publicación.</p>'
         cards += f'<a class="seccion" href="{key}.html"><div class="tarjeta-top"><span class="etiqueta">{e(freq)}</span><span class="numero">0{number}</span></div><h2>{e(title)}</h2><p>{e(desc)}</p><span class="cobertura">{e(section["periodo"])}</span>{summary}<span class="acceso">Consultar resumen {freq.lower()} <span aria-hidden="true">→</span></span></a>'
-    (ROOT/'index.html').write_text(shell('Inicio', f'<section class="intro"><span class="etiqueta">Repositorio de noticias</span><h1>Información relevante para el seguimiento del sector agrícola</h1><p>Consulta los reportes de cultivos, las novedades del sector MIDAGRI y el seguimiento de eventos meteorológicos.</p></section><nav class="secciones" aria-label="Secciones de noticias">{cards}</nav>'), encoding='utf-8')
+    (ROOT/'index.html').write_text(shell('Inicio', f'<section class="intro"><span class="etiqueta">Repositorio de noticias</span><h1>Información relevante para el seguimiento del sector agrícola</h1><p>Consulta diariamente el desempeño de cultivos, las novedades del sector MIDAGRI y los eventos meteorológicos. Filtra por fechas y palabras clave para descargar tu reporte.</p></section><nav class="secciones" aria-label="Secciones de noticias">{cards}</nav>'), encoding='utf-8')
     for key,(title,desc,freq) in SECCIONES.items():
         section = data[key]
+        section['periodo']='Histórico disponible · Frecuencia diaria'
         notes = sorted(section['noticias'], key=lambda n: date.fromisoformat(n['fecha']), reverse=True)
         rows = ''
         for n in notes:
@@ -51,14 +54,14 @@ def generate():
         extra = f'<details><summary>Cultivos incluidos en el seguimiento</summary><p>{CULTIVOS}</p></details>' if key == 'cultivos' else ''
         if key == 'fen':
             extra = '<p class="contexto">El seguimiento incluye eventos meteorológicos y afectaciones viales. La relación con el FEN se indicará cuando una fuente competente la establezca.</p>'
-        selector=''
+        asset='assets/' if (ROOT/'assets').exists() else ''
+        logo=ROOT/asset/'logo_midagri.png'
+        payload=json.dumps(dict(seccion=key,titulo=title,noticias=notes,logo='data:image/png;base64,'+base64.b64encode(logo.read_bytes()).decode('ascii')),ensure_ascii=False).replace('<','\\u003c')
+        selector='<section class="archivo filtro"><h2>Consulta y descarga tu reporte</h2><div class="filtros-diarios"><div><label for="desde">Fecha de inicio</label><input type="date" id="desde" required></div><div><label for="hasta">Fecha de fin</label><input type="date" id="hasta" required></div><div class="buscador"><label for="buscar">Buscar por palabras clave</label><input type="search" id="buscar" placeholder="Ej.: mango, lluvias, precios…"></div></div><p class="contexto">El PDF incluirá las noticias de esta sección que coincidan con las fechas y palabras clave seleccionadas.</p><div class="acciones-filtro"><button class="boton" id="descargar-filtrado" type="button">Descargar reporte institucional PDF</button><button class="boton inicio" id="restablecer" type="button">Restablecer filtros</button></div><p id="cantidad" role="status" aria-live="polite"></p><p id="error-filtro" role="alert"></p></section><div id="sin-resultados" class="vacio" hidden>No se encontraron noticias. Prueba otro rango de fechas o palabras clave.</div>'
         if section.get('periodos'):
-            options='<option value="todos">Todos los periodos</option>'+''.join(f'<option value="{e(p["id"])}">{e(p["label"])}</option>' for p in section['periodos'])
-            downloads=''.join(f'<a class="descarga-periodo boton" data-periodo="{e(p["id"])}" href="{e(p["pdf"])}" download>Descargar PDF · {e(p["label"])}</a>' for p in section['periodos'])
-            label='Selecciona la fecha del reporte diario' if key=='fen' else 'Selecciona el periodo semanal'
-            explanation='Los PDF diarios conservan el contenido original completo; las noticias del portal están clasificadas por tema.' if key=='fen' else 'Consulta las noticias de esta sección y descarga el reporte semanal original completo, que reúne cultivos y MIDAGRI.'
-            selector=f'<section class="archivo filtro"><label for="periodo"><strong>{label}</strong></label><select id="periodo">{options}</select><p class="contexto">{explanation}</p><div class="descargas">{downloads}</div><p id="cantidad" role="status" aria-live="polite"></p></section>'
-            selector+='''<script>document.addEventListener('DOMContentLoaded',()=>{const select=document.getElementById('periodo');function filtrar(){let count=0;document.querySelectorAll('.noticia').forEach(el=>{el.hidden=select.value!=='todos'&&!el.dataset.periodos.split(' ').includes(select.value);if(!el.hidden)count++});document.querySelectorAll('.descarga-periodo').forEach(el=>el.hidden=select.value!=='todos'&&el.dataset.periodo!==select.value);document.getElementById('cantidad').textContent=count+' noticias en esta sección';}select.addEventListener('change',filtrar);filtrar();});</script>'''
+            downloads=''.join(f'<li><a href="{e(p["pdf"])}" download>PDF original · {e(p["label"])}</a></li>' for p in section['periodos'])
+            archive_html+=f'<details class="archivo"><summary>Reportes originales por periodo</summary><ul>{downloads}</ul></details>'
+        selector+=f'<script type="application/json" id="datos-reporte">{payload}</script><script defer src="jspdf.umd.min.js"></script><script defer src="jspdf.plugin.autotable.min.js"></script><script defer src="reporte-interactivo.js"></script>'
         body = f'<a class="boton inicio" href="index.html">← Inicio</a><section class="intro"><span class="etiqueta">{e(freq)}</span><h1>{e(title)}</h1><p>{e(desc)}</p><p class="periodo">{e(section["periodo"])}</p>{extra}</section>{selector}<section class="noticias" aria-label="Noticias ordenadas de más reciente a más antigua">{rows}</section>{archive_html}<a class="boton inicio" href="index.html">← Volver al inicio</a>'
         (ROOT/f'{key}.html').write_text(shell(title, body), encoding='utf-8')
     print('Portal generado: inicio y tres secciones.')
