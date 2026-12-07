@@ -1,1 +1,48 @@
-
+name: Importar HTML y publicar noticias
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'entradas/**/*.html'
+      - 'noticias.json'
+      - 'importar_noticias.py'
+      - 'generar_portal.py'
+      - 'estilos.css'
+      - '.github/workflows/importar-noticias.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: portal-noticias
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Clasificar HTML y generar portal
+        run: |
+          python importar_noticias.py
+          python generar_portal.py
+          mkdir -p _sitio
+          python -c "from pathlib import Path; import shutil; [shutil.copy2(p, Path('_sitio')/p.name) for p in Path('.').iterdir() if p.is_file() and p.suffix in ['.html','.css','.png','.pdf']]"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: revision-clasificacion
+          path: |
+            pendientes_revision.json
+            clasificacion.json
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _sitio
+      - name: Publicar
+        id: deployment
+        uses: actions/deploy-pages@v4
