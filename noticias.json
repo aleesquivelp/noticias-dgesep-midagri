@@ -1,0 +1,1297 @@
+{
+  "cultivos": {
+    "periodo": "27 de noviembre al 4 de diciembre de 2026",
+    "noticias": [
+      {
+        "fecha": "2026-12-04",
+        "tema": "Mango",
+        "titulo": "Cosechas adelantadas ante las lluvias",
+        "resumen": "ADEX advierte una caída de alrededor de 70% en la producción de la campaña 2026/2027. El avance de las cosechas permitió incrementar temporalmente los envíos y reducir la exposición a lluvias, pero el gremio prevé menor suministro para el resto de la temporada. Entre enero y septiembre, mango y derivados sumaron US$402,1 millones exportados.",
+        "fuente": "PQS, con información de ADEX",
+        "url": "https://pqs.pe/actualidad/economia/productores-de-mango-adelantan-cosechas-ante-lluvias-y-preven-caida-en-la-produccion/",
+        "periodos": [
+          "2026-11-27_2026-12-04"
+        ]
+      },
+      {
+        "fecha": "2026-12-04",
+        "tema": "Uva",
+        "titulo": "Superficie certificada alcanza 23.366 hectáreas",
+        "resumen": "Provid informó que en la campaña 2025/2026 se certificaron 23.366 hectáreas de uva de mesa, 0,2% más que en el ciclo anterior. Ica concentró 49,21% de la superficie y Piura 33,18%. La publicación corresponde a diciembre y presenta resultados de la campaña 2025/2026.",
+        "fuente": "Agraria.pe",
+        "url": "https://agraria.pe/noticias/23-366-hectareas-de-uva-de-mesa-fueron-certificadas-en-la-ca-43596",
+        "periodos": [
+          "2026-11-27_2026-12-04"
+        ]
+      },
+      {
+        "fecha": "2026-12-04",
+        "titulo": "Desborde del río Yapatera arrasa cultivos de mango y limón en Chulucanas tras intensas lluvias en Piura",
+        "resumen": "La crecida del caudal cubrió con agua y lodo parcelas agrícolas del caserío de Fátima. Productores piden maquinaria pesada para reforzar defensas ribereñas.",
+        "fuente": "RPP",
+        "url": "https://rpp.pe/peru/piura/desborde-del-rio-yapatera-dana-cultivos-en-chulucanas-piura-noticia-1721192",
+        "documento": "Reporte diario de noticias Perú 2026-12-04.pdf",
+        "tema": "Actualidad agraria",
+        "clasificacion_motivo": "El titular identifica un cultivo como asunto principal.",
+        "periodos": [
+          "2026-11-27_2026-12-04"
+        ]
+      },
+      {
+        "fecha": "2026-12-03",
+        "tema": "Arándano",
+        "titulo": "Exportaciones retroceden con resultados regionales distintos",
+        "resumen": "Entre el 1 de enero y el 28 de noviembre se exportaron 285,1 millones de kilos de arándano fresco, 12,07% menos que en igual periodo de 2025, según Inform@cción. La Libertad y Lambayeque disminuyeron sus envíos, mientras Ica creció 43,42% y Áncash 10,44%. El especialista señala que los mayores precios podrían sostener el valor anual exportado.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/caen-exportaciones-de-arandano-fresco-de-la-libertad-y-lamba-43586",
+        "periodos": [
+          "2026-11-27_2026-12-04"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "tema": "Zanahoria, papa, cebolla y choclo",
+        "titulo": "Alimentos presionan la inflación de noviembre",
+        "resumen": "El INEI reportó que el IPC de Lima Metropolitana aumentó 1,08% en noviembre. Alimentos y bebidas no alcohólicas subieron 3,69%, con incidencia de hortalizas y tubérculos, entre ellos zanahoria, cebolla, choclo y diversas variedades de papa. Los resultados describen precios al consumidor del mes de noviembre.",
+        "fuente": "Agraria.pe, con cifras del INEI",
+        "url": "https://www.agraria.pe/noticias/precios-al-consumidor-de-lima-metropolitana-subieron-1-08-en-43584",
+        "periodos": [
+          "2026-11-27_2026-12-04"
+        ]
+      },
+      {
+        "fecha": "2026-12-01",
+        "tema": "Café",
+        "titulo": "Proyectan menor valor y volumen exportado al cierre del año",
+        "resumen": "La nota proyecta exportaciones de café verde por US$1.505 millones y 220.000 toneladas al cierre de 2026, con caídas de 18,7% en valor y 11% en volumen frente al año anterior. También estima una producción de 250.000 toneladas, 12,3% menor que en 2025. Son proyecciones de cierre anual.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/exportaciones-peruanas-de-cafe-caerian-18-7-en-valor-y-11-en-43569",
+        "periodos": [
+          "2026-11-27_2026-12-04"
+        ]
+      },
+      {
+        "fecha": "2026-11-30",
+        "tema": "Palta",
+        "titulo": "Organización de Ayacucho exporta directamente a España",
+        "resumen": "Centrade, de La Mar, Ayacucho, logró exportar directamente 25 toneladas de palta a España. La asociación reúne a 70 socios y cuenta con aproximadamente 80 hectáreas de producción. La organización busca ampliar sus destinos comerciales.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/ayacucho-centrade-logra-exportar-25-toneladas-de-palta-a-esp-43566",
+        "periodos": [
+          "2026-11-27_2026-12-04"
+        ]
+      },
+      {
+        "fecha": "2026-11-30",
+        "tema": "Mango",
+        "titulo": "Crece el volumen exportado al inicio de la campaña",
+        "resumen": "Desde la semana 35 hasta la semana 46 de la campaña 2026/2027, los envíos peruanos de mango fresco alcanzaron 14.455 toneladas, un incremento de 125,8% frente al mismo tramo del ciclo anterior. El dato corresponde al avance inicial de campaña.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/exportaciones-de-mango-fresco-crecen-en-volumen-125-8-en-el--43561",
+        "periodos": [
+          "2026-11-27_2026-12-04"
+        ]
+      },
+      {
+        "fecha": "2026-11-27",
+        "tema": "Café",
+        "titulo": "Consumo nacional llega a 2,2 kilos por persona",
+        "resumen": "La Junta Nacional del Café informó que el consumo anual por persona alcanza 2,2 kilos. Según el gremio, 60% corresponde a café nacional y 40% a importado. La información se presentó durante la inauguración de Expocafé Perú 2026.",
+        "fuente": "Agraria.pe",
+        "url": "https://agraria.pe/noticias/jnc-consumo-per-capita-de-cafe-en-peru-crece-y-alcanza-los-2-43550",
+        "periodos": [
+          "2026-11-27_2026-12-04",
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-26",
+        "tema": "Limón, Papa, Cebolla, Zanahoria, Tomate, Camote, Yuca, Naranja, Manzana, Piña, Papaya, Plátano, Uva, MIDAGRI",
+        "titulo": "El MIDAGRI reportó el ingreso de 11.819 toneladas a los dos principales mercados mayoristas de Lima el 26 de…",
+        "resumen": "El MIDAGRI reportó el ingreso de 11.819 toneladas a los dos principales mercados mayoristas de Lima el 26 de noviembre. El GMML recibió 9.211 toneladas, 14,8% más que el promedio de los cuatro jueves previos. Los precios referenciales incluyeron camote amarillo a S/0,95, limón sutil en bolsa a S/1,11 y yuca amarilla a S/1,71 por kilo.",
+        "fuente": "Revista Economía",
+        "url": "https://www.revistaeconomia.com/abastecimiento-mercados-mayoristas-lima/",
+        "periodos": [
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-26",
+        "tema": "Cacao",
+        "titulo": "Inacal aprobó dos guías para implementar normas técnicas vinculadas al cacao",
+        "resumen": "Inacal aprobó dos guías para implementar normas técnicas vinculadas al cacao. Una orienta las buenas prácticas de cosecha, beneficio, almacenamiento e higiene. La otra establece requisitos mínimos para laboratorios de control de calidad física y sensorial de granos, pasta y nibs. Están dirigidas a productores, cooperativas, procesadores y laboratorios.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/aprueban-dos-guias-de-implementacion-para-impulsar-la-calida-43547",
+        "periodos": [
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-26",
+        "tema": "Mango",
+        "titulo": "Según Agrodata, entre enero y octubre de 2026 Perú exportó 9,70 millones de kilos de mango en conserva por…",
+        "resumen": "Según Agrodata, entre enero y octubre de 2026 Perú exportó 9,70 millones de kilos de mango en conserva por US$12,41 millones FOB. Estados Unidos fue el principal destino, seguido de Países Bajos y Chile. Las cifras corresponden al acumulado de los primeros diez meses del año.",
+        "fuente": "Agraria.pe",
+        "url": "https://agraria.pe/noticias/exportacion-peruana-de-mango-en-conserva-alcanzo-los-us-12-4-43543",
+        "periodos": [
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-25",
+        "tema": "Arroz, Papa, Cebolla, Ajo, Zanahoria, Tomate, Choclo, Plátano, Palta",
+        "titulo": "Un análisis de Eduardo Zegarra con datos del SISAP registra aumentos de precios mayoristas entre septiembre y…",
+        "resumen": "Un análisis de Eduardo Zegarra con datos del SISAP registra aumentos de precios mayoristas entre septiembre y noviembre. La zanahoria pasó de S/1,32 a S/2,93 por kilo y la papa blanca de S/0,94 a S/1,80. También subieron choclo, palta fuerte, cebolla y ajo. El tomate bajó de S/4,29 a S/3,24. Son comparaciones entre promedios mayoristas de esos periodos.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/alerta-por-escalada-de-precios-de-alimentos-en-lima-la-zanah-43532",
+        "periodos": [
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-25",
+        "tema": "Arándano, Uva, Espárrago, Cacao",
+        "titulo": "Tras la firma del TLC entre Perú y Tailandia, Idexcam identificó oportunidades para ampliar los envíos de uva…",
+        "resumen": "Tras la firma del TLC entre Perú y Tailandia, Idexcam identificó oportunidades para ampliar los envíos de uva fresca, espárrago y cacao en polvo. Entre enero y septiembre de 2026, el arándano fresco registró US$8,3 millones exportados a ese mercado. El análisis destaca el potencial para diversificar la oferta peruana.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/tlc-con-tailandia-impulsara-oportunidades-para-agroexportaci-43537",
+        "periodos": [
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-25",
+        "tema": "Palta",
+        "titulo": "ProHass advirtió que la producción de palta Hass podría disminuir hasta 45% en la campaña 2027 frente a 2026,…",
+        "resumen": "ProHass advirtió que la producción de palta Hass podría disminuir hasta 45% en la campaña 2027 frente a 2026, según evaluaciones preliminares. Las altas temperaturas afectan la floración, el cuajado y el desarrollo de los frutos, especialmente en el norte. El gremio prevé contar con una estimación más precisa entre febrero y marzo de 2027.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/el-nino-produccion-de-palta-hass-de-peru-caeria-hasta-en-45--43530",
+        "periodos": [
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-24",
+        "tema": "Limón",
+        "titulo": "La nota recoge recomendaciones de CultiVida para reforzar la vigilancia sanitaria del limón ante el calor y las…",
+        "resumen": "La nota recoge recomendaciones de CultiVida para reforzar la vigilancia sanitaria del limón ante el calor y las lluvias previstas. Piura concentra alrededor del 63% de la producción nacional. El monitoreo, el drenaje y las buenas prácticas agrícolas buscan reducir riesgos para la próxima campaña, especialmente por enfermedades favorecidas por la humedad.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/recomiendan-detectar-efectos-estres-y-aplicar-bioestimulacio-43528",
+        "periodos": [
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-24",
+        "tema": "Palta, MIDAGRI",
+        "titulo": "La Rueda de Negocios de la Palta de los Andes, organizada por Agromercado en Ayacucho, generó expectativas…",
+        "resumen": "La Rueda de Negocios de la Palta de los Andes, organizada por Agromercado en Ayacucho, generó expectativas comerciales por S/31,3 millones. Reunió a 60 organizaciones de productores y 27 empresas compradoras. La oferta referencial fue de 7.829 toneladas para comercialización en fresco y procesamiento. Los montos corresponden a expectativas de negocio.",
+        "fuente": "Agraria.pe",
+        "url": "https://agraria.pe/noticias/rueda-de-negocios-de-la-palta-de-los-andes-genera-expectativ-43529",
+        "periodos": [
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-22",
+        "tema": "Limón, Arroz, Camote, Yuca, Mandarina, Naranja, Manzana, Piña, Papaya, Plátano",
+        "titulo": "Comerciantes de Arequipa atribuyen el encarecimiento de frutas a la menor oferta y a los mayores costos de…",
+        "resumen": "Comerciantes de Arequipa atribuyen el encarecimiento de frutas a la menor oferta y a los mayores costos de transporte. El reporte recoge papaya entre S/3 y S/4,50, piña entre S/3 y S/3,50, manzana entre S/8 y S/10 y mandarina entre S/4 y S/6. También consigna cotizaciones de yuca, camote y arroz. Son referencias de los mercados consultados.",
+        "fuente": "Diario Viral",
+        "url": "https://diarioviral.pe/arequipa/fenmeno-el-nio-y-alza-de-combustibles-encarecen-las-frutas-en-mercados-de-arequipa-62910",
+        "periodos": [
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-20",
+        "tema": "Mango",
+        "titulo": "El especialista Milton Calle advierte que las lluvias en Piura favorecen infecciones latentes de antracnosis",
+        "resumen": "El especialista Milton Calle advierte que las lluvias en Piura favorecen infecciones latentes de antracnosis. San Lorenzo acumula unos 140 mm desde mediados de octubre. La fruta aparentemente sana puede deteriorarse durante el tránsito a Estados Unidos y el tratamiento hidrotérmico no controla esta enfermedad.",
+        "fuente": "Agraria.pe",
+        "url": "https://agraria.pe/noticias/mango-peruano-lluvias-y-antracnosis-latentes-complican-campa-43512",
+        "periodos": [
+          "2026-11-13_2026-11-20",
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-19",
+        "tema": "Espárrago",
+        "titulo": "Según el IPEH, al cierre de la semana 45 se exportaron a Estados Unidos 10,46 millones de cajas de espárrago…",
+        "resumen": "Según el IPEH, al cierre de la semana 45 se exportaron a Estados Unidos 10,46 millones de cajas de espárrago fresco de cinco kilos, 13,4% menos que en igual periodo de 2025. Ese destino concentra el 73% de los envíos. El gremio también advierte que el calor puede alterar el crecimiento, la cosecha y los calibres.",
+        "fuente": "Agraria.pe",
+        "url": "https://agraria.pe/noticias/estados-unidos-concentra-el-73-del-esparrago-fresco-peruano--43502",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-18",
+        "tema": "Plátano, MIDAGRI",
+        "titulo": "El río Tumbes alcanzó un caudal de 1.340,85 m³/s el 17 de noviembre y superó el umbral rojo",
+        "resumen": "El río Tumbes alcanzó un caudal de 1.340,85 m³/s el 17 de noviembre y superó el umbral rojo. La ANA ejecuta limpieza y descolmatación en El Naranjo–Casa Blanqueada, San Jacinto, para proteger 250 hectáreas de banano y plátano dominico, así como la infraestructura de riego.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/rio-tumbes-supera-umbral-rojo-aceleran-descolmatacion-para-p-43491",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-18",
+        "tema": "Arándano",
+        "titulo": "Proarándanos proyecta que la exportación de arándano orgánico cierre la campaña 2026/2027 en 24.400 toneladas,…",
+        "resumen": "Proarándanos proyecta que la exportación de arándano orgánico cierre la campaña 2026/2027 en 24.400 toneladas, 31,46% menos que la campaña anterior. Hasta la semana 45 se enviaron 14.700 toneladas, una disminución interanual de 35,53%. La estimación corresponde al segmento orgánico.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/exportaciones-de-arandanos-organicos-caerian-31-46-en-volume-43489",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-17",
+        "tema": "Limón, Cebolla, Naranja, Palta, Café",
+        "titulo": "El proyecto Agricultura Familiar de Piura destinará más de 10.000 plantones de café Catimor a 25 familias de…",
+        "resumen": "El proyecto Agricultura Familiar de Piura destinará más de 10.000 plantones de café Catimor a 25 familias de Sícchez, Ayabaca, para instalar unas cinco hectáreas. El vivero también produce patrones para cítricos y hortalizas, y ha entregado plantones de palto injertado. La intervención incluye capacitación mediante escuelas de campo.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/piura-entregaran-mas-de-10-mil-plantones-de-cafe-a-familias--43487",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-17",
+        "tema": "Arroz, MIDAGRI",
+        "titulo": "Productores de la cooperativa COOPSAA, de San Martín, vendieron 35 toneladas de arroz en una jornada de…",
+        "resumen": "Productores de la cooperativa COOPSAA, de San Martín, vendieron 35 toneladas de arroz en una jornada de comercialización directa en Huancayo. La actividad formó parte de la Maratón del Arroz Peruano, vinculada a la articulación comercial de Agromercado.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/productores-de-san-martin-venden-35-toneladas-de-arroz-en-me-43484",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-16",
+        "tema": "Arándano, Cacao",
+        "titulo": "El pronóstico del Senamhi difundido por Gestión identifica riesgos de nivel medio a alto para el cacao de zonas…",
+        "resumen": "El pronóstico del Senamhi difundido por Gestión identifica riesgos de nivel medio a alto para el cacao de zonas expuestas al déficit hídrico y al calor en la Amazonía. En arándano de la costa norte, las temperaturas elevadas y las lluvias podrían afectar la producción y favorecer enfermedades, con mayor riesgo hacia enero de 2027.",
+        "fuente": "Gestión",
+        "url": "https://gestion.pe/economia/el-nino-tres-productos-de-agroexportacion-de-peru-enfrentarian-riesgo-alto-hasta-enero-2027-noticia/",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-16",
+        "tema": "Uva",
+        "titulo": "Entre las semanas 27 y 45 de la campaña 2026/2027 se exportaron 21,7 millones de cajas de uva de mesa de 8,2…",
+        "resumen": "Entre las semanas 27 y 45 de la campaña 2026/2027 se exportaron 21,7 millones de cajas de uva de mesa de 8,2 kilos, 48% más que en igual tramo de la campaña anterior. Piura concentró el 64% del volumen, seguida de Ica con 13% y Lambayeque con 10%. Las cifras corresponden al avance de campaña.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/exportaciones-de-uva-de-mesa-crecieron-en-volumen-48-hasta-l-43475",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-15",
+        "tema": "Limón, Papa, Cebolla, Ajo, Zanahoria, Tomate, Choclo, Camote, Arveja grano verde",
+        "titulo": "Un recorrido por mercados de Arequipa registró papa rosada a S/4 por kilo y ajo arequipeño entre S/20 y S/24",
+        "resumen": "Un recorrido por mercados de Arequipa registró papa rosada a S/4 por kilo y ajo arequipeño entre S/20 y S/24. También reportó choclo a S/8, cebolla entre S/3,50 y S/4, zanahoria y tomate entre S/3 y S/4, y camote entre S/3 y S/3,50. Las cotizaciones corresponden a los puestos visitados.",
+        "fuente": "Revelación.pe",
+        "url": "https://revelacion.pe/regional/2026/11/15/papa-y-ajo-duplican-sus-precios-mientras-balon-de-gas-supera-los-s-70-144277",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-13",
+        "tema": "Papa",
+        "titulo": "Una nota especializada destaca la exposición de zonas productoras de papa a las lluvias asociadas a El Niño",
+        "resumen": "Una nota especializada destaca la exposición de zonas productoras de papa a las lluvias asociadas a El Niño. La declaratoria de emergencia por 60 días alcanza a 1.380 distritos y busca facilitar medidas de prevención y respuesta ante las precipitaciones.",
+        "fuente": "Potatoes.News",
+        "url": "https://es.potatoes.news/peru-declares-emergency-in-1380-districts-over-el-nino-including-key-potato-regions/",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      },
+      {
+        "fecha": "2026-11-13",
+        "tema": "Papa, MIDAGRI",
+        "titulo": "Tres organizaciones de Umari, Huánuco, comercializaron 50.084 kilos de papa Capiro y Amarilla Ambo con mercados…",
+        "resumen": "Tres organizaciones de Umari, Huánuco, comercializaron 50.084 kilos de papa Capiro y Amarilla Ambo con mercados de Lima y la industria de snacks. La nota destaca el acompañamiento de Agromercado. Las ventas reportadas se realizaron entre abril y junio de 2026.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/productores-de-papa-de-umari-colocan-mas-de-50-tn-con-mercad-43468",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-13",
+        "tema": "Plátano",
+        "titulo": "Los envíos peruanos de banano fresco superaron los 146 millones de kilos hasta octubre de 2026 y alcanzaron…",
+        "resumen": "Los envíos peruanos de banano fresco superaron los 146 millones de kilos hasta octubre de 2026 y alcanzaron US$127,8 millones. La publicación presenta el resultado acumulado de los primeros diez meses del año.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/peru-exporto-mas-de-146-millones-de-kilos-de-banano-fresco-h-43467",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-12",
+        "tema": "Limón, Cebolla, Mandarina, Plátano, Arándano, Uva, Palta, Espárrago, Café, Cacao, Mango",
+        "titulo": "Las agroexportaciones sumaron US$9.933 millones entre enero y septiembre, 1,2% más que un año antes",
+        "resumen": "Las agroexportaciones sumaron US$9.933 millones entre enero y septiembre, 1,2% más que un año antes. En valor crecieron arándano (+24,1%), uva (+23,4%), palta (+6,8%) y espárrago (+6,6%). Cayeron mandarina (−4,4%), cebolla (−2,5%), café (−2,9%) y cacao y derivados (−46,5%). Mango, banano y limón registraron aumentos.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/agroexportaciones-sumaron-us-9-933-millones-a-septiembre-de--43458",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      },
+      {
+        "fecha": "2026-11-11",
+        "tema": "Espárrago",
+        "titulo": "El Instituto Peruano del Espárrago y Hortalizas proyecta que el volumen exportado de espárrago fresco caiga 12%…",
+        "resumen": "El Instituto Peruano del Espárrago y Hortalizas proyecta que el volumen exportado de espárrago fresco caiga 12% en 2026. Atribuye la menor oferta exportable al calor y al menor peso de los turiones. Al 25 de octubre se habían enviado 13,66 millones de cajas de cinco kilos.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/exportaciones-peruanas-de-esparragos-frescos-caerian-en-volu-43449",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      },
+      {
+        "fecha": "2026-11-10",
+        "tema": "Arroz, Papa, Arándano, Palta",
+        "titulo": "Según el pronóstico del Senamhi difundido por Gestión, hasta diciembre el riesgo para el arroz podría ser alto…",
+        "resumen": "Según el pronóstico del Senamhi difundido por Gestión, hasta diciembre el riesgo para el arroz podría ser alto o muy alto según la zona. En papa, el riesgo alto se concentra en partes de la sierra central y el altiplano. El clima también podría afectar el volumen exportable del arándano y retrasar la floración de la palta Hass en la costa norte.",
+        "fuente": "Gestión",
+        "url": "https://gestion.pe/economia/el-nino-ahoga-previsiones-sobre-5-principales-cultivos-de-peru-hasta-diciembre-aumenta-amenaza-noticia/",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      },
+      {
+        "fecha": "2026-11-10",
+        "tema": "Uva",
+        "titulo": "Provid ajustó su tercera proyección para la campaña 2026/2027 a 66,1 millones de cajas de uva de mesa de 8,2 kg",
+        "resumen": "Provid ajustó su tercera proyección para la campaña 2026/2027 a 66,1 millones de cajas de uva de mesa de 8,2 kg. La estimación corresponde al volumen de exportación de la campaña.",
+        "fuente": "Redagrícola",
+        "url": "https://redagricola.com/provid-ajusta-a-66-millones-de-cajas-la-exportacion-de-uva-de-mesa-desde-peru-para-la-temporada-2026-27/",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      },
+      {
+        "fecha": "2026-11-09",
+        "tema": "Cacao",
+        "titulo": "La Cooperativa Agraria Norandino impulsa tres viveros en Motupillo y Puchaca, en Ferreñafe, Lambayeque",
+        "resumen": "La Cooperativa Agraria Norandino impulsa tres viveros en Motupillo y Puchaca, en Ferreñafe, Lambayeque. Los viveros acumularon 60.000 plantones y buscan ampliar las áreas de cultivo en coordinación con productores locales y la Agencia Agraria de Ferreñafe.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/norandino-impulsa-implementacion-de-tres-viveros-de-cacao-en-43436",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      },
+      {
+        "fecha": "2026-11-09",
+        "tema": "Mango",
+        "titulo": "El especialista Jim Ruiz informó que las zonas productoras de mango de Piura acumularon más de 70 mm de lluvia,…",
+        "resumen": "El especialista Jim Ruiz informó que las zonas productoras de mango de Piura acumularon más de 70 mm de lluvia, un nivel inusual para la época. Señaló que el riesgo climático se suma a la competencia de Brasil en los mercados de exportación.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/mango-peruano-entre-el-nino-y-la-competencia-de-brasil-43437",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      },
+      {
+        "fecha": "2026-11-08",
+        "tema": "Café",
+        "titulo": "FICAFÉ Cusco registró S/4,8 millones en financiamiento en la Rueda de Capitales de Produce",
+        "resumen": "FICAFÉ Cusco registró S/4,8 millones en financiamiento en la Rueda de Capitales de Produce. La rueda del Mincetur alcanzó US$20,5 millones en oportunidades de exportación para el café peruano.",
+        "fuente": "El Peruano",
+        "url": "https://elperuano.pe/noticia/308583-ficafe-cusco-2026-supera-expectativas-y-genera-48-millones-de-soles-en-financiamiento",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      },
+      {
+        "fecha": "2026-11-06",
+        "tema": "Limón, Papa, Cebolla, MIDAGRI",
+        "titulo": "En el balance de sus primeros 100 días, el MIDAGRI reportó acciones de prevención frente a El Niño y más de…",
+        "resumen": "En el balance de sus primeros 100 días, el MIDAGRI reportó acciones de prevención frente a El Niño y más de 18.000 créditos aprobados por el Fondo Agroperú entre agosto y octubre. También informó avances en protocolos para facilitar el acceso de la papa, la cebolla y el limón a nuevos mercados.",
+        "fuente": "El Peruano",
+        "url": "https://elperuano.pe/noticia/308493-midagri-priorizo-prevencion-ante-el-nino-e-impulso-medidas-de-apoyo-a-familias-agricultoras",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      },
+      {
+        "fecha": "2026-11-05",
+        "tema": "Arándano, Uva, Palta, Cacao",
+        "titulo": "Las agroexportaciones peruanas alcanzaron US$8.334 millones entre enero y agosto de 2026, un aumento interanual…",
+        "resumen": "Las agroexportaciones peruanas alcanzaron US$8.334 millones entre enero y agosto de 2026, un aumento interanual de 2,3%. Arándano, palta y uva impulsaron el acumulado, mientras que la caída de los envíos de cacao y sus derivados moderó el crecimiento.",
+        "fuente": "El Peruano",
+        "url": "https://elperuano.pe/noticia/308377-agro-peruano-consolida-su-liderazgo-en-el-comercio-mundial",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      }
+    ],
+    "reportes": [
+      {
+        "titulo": "Reporte revisado del 27/11 al 04/12/2026 (cultivos y MIDAGRI)",
+        "archivo": "Reporte_noticias_agricolas_27_noviembre_al_4_diciembre_2026.html"
+      }
+    ],
+    "periodos": [
+      {
+        "id": "2026-11-27_2026-12-04",
+        "label": "27/11/2026 al 04/12/2026",
+        "pdf": "Reporte_noticias_agricolas_27_noviembre_al_4_diciembre_2026.pdf"
+      },
+      {
+        "id": "2026-11-20_2026-11-27",
+        "label": "20/11/2026 al 27/11/2026",
+        "pdf": "Reporte_semanal_2026-11-20_2026-11-27.pdf"
+      },
+      {
+        "id": "2026-11-13_2026-11-20",
+        "label": "13/11/2026 al 20/11/2026",
+        "pdf": "Reporte_semanal_2026-11-13_2026-11-20.pdf"
+      },
+      {
+        "id": "2026-11-05_2026-11-13",
+        "label": "05/11/2026 al 13/11/2026",
+        "pdf": "Reporte_semanal_2026-11-05_2026-11-13.pdf"
+      }
+    ]
+  },
+  "midagri": {
+    "periodo": "27 de noviembre al 4 de diciembre de 2026",
+    "noticias": [
+      {
+        "fecha": "2026-12-03",
+        "tema": "MIDAGRI / ANA",
+        "titulo": "Culminan intervenciones preventivas en Lima",
+        "resumen": "La ANA informó que culminó los trabajos programados en puntos críticos de Lima Metropolitana, Huarochirí y Huaral. Las intervenciones abarcaron 14,98 kilómetros de cauces e incluyeron limpieza, descolmatación y acondicionamiento para reducir el riesgo de desbordes ante las lluvias. La nota señala una cobertura de más de 20.000 pobladores.",
+        "fuente": "Diario UNO",
+        "url": "https://diariouno.pe/2026/12/03/ana-mas-de-20-mil-pobladores-estaran-protegidos-tras-culminar-trabajos-en-todos-los-puntos-criticos-de-lima/",
+        "periodos": [
+          "2026-11-27_2026-12-04"
+        ]
+      },
+      {
+        "fecha": "2026-11-27",
+        "tema": "MIDAGRI",
+        "titulo": "Recursos para mantenimiento de infraestructura de riego",
+        "resumen": "El MIDAGRI informó que dispone de S/150 millones para limpieza de canales y reservorios y mantenimiento de infraestructura hidráulica mediante núcleos ejecutores. La nota reporta 12 convenios adicionales por S/2,95 millones, con los que se alcanzan 68 convenios suscritos.",
+        "fuente": "La Última",
+        "url": "https://www.diariolaultima.pe/2026/11/27/midagri-y-juntas-de-usuarios-impulsan-mejoras-en-canales-y-sistemas-de-riego-con-una-inversion-prevista-de-s-150-millones/",
+        "periodos": [
+          "2026-11-27_2026-12-04",
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-27",
+        "tema": "MIDAGRI / Abastecimiento",
+        "titulo": "Ingresos de alimentos dentro de su promedio",
+        "resumen": "El ministro de Desarrollo Agrario y Riego indicó que el flujo de alimentos hacia los mercados se mantiene en su promedio, con ingresos diarios de entre 8.000 y 10.000 toneladas. Vinculó las alzas de algunos precios con los costos del petróleo, fertilizantes y transporte, y con la menor producción agrícola de septiembre.",
+        "fuente": "Agraria.pe",
+        "url": "https://agraria.pe/noticias/segun-midagri-flujo-de-alimentos-a-mercados-del-pais-se-mant-43556",
+        "periodos": [
+          "2026-11-27_2026-12-04",
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-26",
+        "tema": "Limón, Papa, Cebolla, Zanahoria, Tomate, Camote, Yuca, Naranja, Manzana, Piña, Papaya, Plátano, Uva, MIDAGRI",
+        "titulo": "El MIDAGRI reportó el ingreso de 11.819 toneladas a los dos principales mercados mayoristas de Lima el 26 de…",
+        "resumen": "El MIDAGRI reportó el ingreso de 11.819 toneladas a los dos principales mercados mayoristas de Lima el 26 de noviembre. El GMML recibió 9.211 toneladas, 14,8% más que el promedio de los cuatro jueves previos. Los precios referenciales incluyeron camote amarillo a S/0,95, limón sutil en bolsa a S/1,11 y yuca amarilla a S/1,71 por kilo.",
+        "fuente": "Revista Economía",
+        "url": "https://www.revistaeconomia.com/abastecimiento-mercados-mayoristas-lima/",
+        "periodos": [
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-24",
+        "tema": "Palta, MIDAGRI",
+        "titulo": "La Rueda de Negocios de la Palta de los Andes, organizada por Agromercado en Ayacucho, generó expectativas…",
+        "resumen": "La Rueda de Negocios de la Palta de los Andes, organizada por Agromercado en Ayacucho, generó expectativas comerciales por S/31,3 millones. Reunió a 60 organizaciones de productores y 27 empresas compradoras. La oferta referencial fue de 7.829 toneladas para comercialización en fresco y procesamiento. Los montos corresponden a expectativas de negocio.",
+        "fuente": "Agraria.pe",
+        "url": "https://agraria.pe/noticias/rueda-de-negocios-de-la-palta-de-los-andes-genera-expectativ-43529",
+        "periodos": [
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-20",
+        "tema": "MIDAGRI",
+        "titulo": "El MIDAGRI informó que priorizó intervenciones en 536 puntos críticos de ocho regiones, desde Tumbes hasta Arequipa",
+        "resumen": "El MIDAGRI informó que priorizó intervenciones en 536 puntos críticos de ocho regiones, desde Tumbes hasta Arequipa. Los trabajos comprenden limpieza, descolmatación y protección de ríos y quebradas para reducir el riesgo de inundaciones y sostener las actividades productivas.",
+        "fuente": "Agraria.pe",
+        "url": "https://mail.agraria.pe/noticias/midagri-prioriza-536-puntos-criticos-de-ocho-regiones-frente-43515",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-20",
+        "tema": "MIDAGRI",
+        "titulo": "La ANA estableció medidas temporales para atender la demanda de agua poblacional y agraria en distritos…",
+        "resumen": "La ANA estableció medidas temporales para atender la demanda de agua poblacional y agraria en distritos declarados en emergencia por déficit hídrico. La nota informa facilidades para iniciar el uso de agua con acreditación de disponibilidad y obras existentes, y para rehabilitar pozos, sujetas a comunicación y a las condiciones de la autoridad competente.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/autorizan-medidas-excepcionales-para-atender-demandas-de-agu-43513",
+        "periodos": [
+          "2026-11-20_2026-11-27"
+        ]
+      },
+      {
+        "fecha": "2026-11-19",
+        "tema": "MIDAGRI",
+        "titulo": "El INIA presentó el primer Mapa Nacional de Fertilidad de Suelos",
+        "resumen": "El INIA presentó el primer Mapa Nacional de Fertilidad de Suelos. La herramienta reúne información de más de 500.000 muestras y busca orientar las decisiones de los productores sobre sus cultivos y el uso de fertilizantes.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/presentan-el-primer-mapa-nacional-de-fertilidad-de-suelos-pa-43507",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-19",
+        "tema": "MIDAGRI",
+        "titulo": "El MIDAGRI sustentó ante el Congreso un proyecto de presupuesto para 2027 de S/3.341,6 millones, 29,2% superior…",
+        "resumen": "El MIDAGRI sustentó ante el Congreso un proyecto de presupuesto para 2027 de S/3.341,6 millones, 29,2% superior al de 2026. La propuesta prioriza infraestructura de riego, siembra y cosecha de agua, cofinanciamiento de planes de negocio y titulación rural. Incluye metas de crédito y protección mediante el Seguro Agrícola Catastrófico.",
+        "fuente": "Agraria.pe",
+        "url": "https://agraria.pe/noticias/presupuesto-2027-asignado-al-agro-asciende-a-s-3-341-6-millo-43506",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-18",
+        "tema": "Plátano, MIDAGRI",
+        "titulo": "El río Tumbes alcanzó un caudal de 1.340,85 m³/s el 17 de noviembre y superó el umbral rojo",
+        "resumen": "El río Tumbes alcanzó un caudal de 1.340,85 m³/s el 17 de noviembre y superó el umbral rojo. La ANA ejecuta limpieza y descolmatación en El Naranjo–Casa Blanqueada, San Jacinto, para proteger 250 hectáreas de banano y plátano dominico, así como la infraestructura de riego.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/rio-tumbes-supera-umbral-rojo-aceleran-descolmatacion-para-p-43491",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-17",
+        "tema": "Arroz, MIDAGRI",
+        "titulo": "Productores de la cooperativa COOPSAA, de San Martín, vendieron 35 toneladas de arroz en una jornada de…",
+        "resumen": "Productores de la cooperativa COOPSAA, de San Martín, vendieron 35 toneladas de arroz en una jornada de comercialización directa en Huancayo. La actividad formó parte de la Maratón del Arroz Peruano, vinculada a la articulación comercial de Agromercado.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/productores-de-san-martin-venden-35-toneladas-de-arroz-en-me-43484",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-13",
+        "tema": "MIDAGRI",
+        "titulo": "El MIDAGRI y el PSI informaron la entrega del terreno para construir la tercera línea del sifón Virú, en La…",
+        "resumen": "El MIDAGRI y el PSI informaron la entrega del terreno para construir la tercera línea del sifón Virú, en La Libertad. La obra tiene una inversión de S/170 millones y forma parte de Chavimochic III.",
+        "fuente": "Diario Comercio / Andina",
+        "url": "https://diariocomercio.com/sociedad/midagri-obra-de-s-170-millones-mejorara-riego-en-111000-hectareas-en-chavimochic/",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      },
+      {
+        "fecha": "2026-11-13",
+        "tema": "Papa, MIDAGRI",
+        "titulo": "Tres organizaciones de Umari, Huánuco, comercializaron 50.084 kilos de papa Capiro y Amarilla Ambo con mercados…",
+        "resumen": "Tres organizaciones de Umari, Huánuco, comercializaron 50.084 kilos de papa Capiro y Amarilla Ambo con mercados de Lima y la industria de snacks. La nota destaca el acompañamiento de Agromercado. Las ventas reportadas se realizaron entre abril y junio de 2026.",
+        "fuente": "Agraria.pe",
+        "url": "https://www.agraria.pe/noticias/productores-de-papa-de-umari-colocan-mas-de-50-tn-con-mercad-43468",
+        "periodos": [
+          "2026-11-13_2026-11-20"
+        ]
+      },
+      {
+        "fecha": "2026-11-12",
+        "tema": "MIDAGRI",
+        "titulo": "El MIDAGRI instaló 34 geotanques en Huánuco para almacenar agua ante el posible déficit hídrico",
+        "resumen": "El MIDAGRI instaló 34 geotanques en Huánuco para almacenar agua ante el posible déficit hídrico. La medida responde a la previsión de lluvias entre normales e inferiores en la sierra centro-oriental y la Amazonía hasta enero.",
+        "fuente": "Ahora Regional",
+        "url": "https://ahora.com.pe/regional/midagri-preve-sequia-en-la-sierra-de-huanuco-por-el-mega-nino-e-instala",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      },
+      {
+        "fecha": "2026-11-11",
+        "tema": "MIDAGRI",
+        "titulo": "Agromercado lanzó FrutiData, un observatorio con referencias de precios en chacra, mercados mayoristas y…",
+        "resumen": "Agromercado lanzó FrutiData, un observatorio con referencias de precios en chacra, mercados mayoristas y exportación para nueve cadenas productivas. La plataforma también incorpora información del Senasa sobre certificados fitosanitarios de exportación.",
+        "fuente": "Guía del AgroExportador",
+        "url": "https://guiadelagroexportador.com.pe/midagri-lanza-frutidata-observatorio-de-nueve-cadenas-productivas-desde-los-precios-en-chacra-hasta-las-referencias-de-exportacion/",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      },
+      {
+        "fecha": "2026-11-07",
+        "tema": "MIDAGRI",
+        "titulo": "El MIDAGRI amplió por 60 días la vigencia del grupo de trabajo sobre compras estatales a la agricultura familiar",
+        "resumen": "El MIDAGRI amplió por 60 días la vigencia del grupo de trabajo sobre compras estatales a la agricultura familiar. La prórroga permite culminar la propuesta normativa para agilizar las adquisiciones públicas y facilitar la participación de los productores.",
+        "fuente": "Andina",
+        "url": "https://andina.pe/agencia/noticia-midagri-amplia-vigencia-grupo-trabajo-sobre-compras-estatales-a-agricultura-familiar-1098980.aspx",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      },
+      {
+        "fecha": "2026-11-06",
+        "tema": "Limón, Papa, Cebolla, MIDAGRI",
+        "titulo": "En el balance de sus primeros 100 días, el MIDAGRI reportó acciones de prevención frente a El Niño y más de…",
+        "resumen": "En el balance de sus primeros 100 días, el MIDAGRI reportó acciones de prevención frente a El Niño y más de 18.000 créditos aprobados por el Fondo Agroperú entre agosto y octubre. También informó avances en protocolos para facilitar el acceso de la papa, la cebolla y el limón a nuevos mercados.",
+        "fuente": "El Peruano",
+        "url": "https://elperuano.pe/noticia/308493-midagri-priorizo-prevencion-ante-el-nino-e-impulso-medidas-de-apoyo-a-familias-agricultoras",
+        "periodos": [
+          "2026-11-05_2026-11-13"
+        ]
+      }
+    ],
+    "reportes": [],
+    "periodos": [
+      {
+        "id": "2026-11-27_2026-12-04",
+        "label": "27/11/2026 al 04/12/2026",
+        "pdf": "Reporte_noticias_agricolas_27_noviembre_al_4_diciembre_2026.pdf"
+      },
+      {
+        "id": "2026-11-20_2026-11-27",
+        "label": "20/11/2026 al 27/11/2026",
+        "pdf": "Reporte_semanal_2026-11-20_2026-11-27.pdf"
+      },
+      {
+        "id": "2026-11-13_2026-11-20",
+        "label": "13/11/2026 al 20/11/2026",
+        "pdf": "Reporte_semanal_2026-11-13_2026-11-20.pdf"
+      },
+      {
+        "id": "2026-11-05_2026-11-13",
+        "label": "05/11/2026 al 13/11/2026",
+        "pdf": "Reporte_semanal_2026-11-05_2026-11-13.pdf"
+      }
+    ]
+  },
+  "fen": {
+    "periodo": "Reporte diario · 7 de diciembre de 2026",
+    "noticias": [
+      {
+        "fecha": "2026-12-07",
+        "tema": "Huaicos · Carretera Central",
+        "titulo": "Restablecen tránsito tras huaico en Chicla",
+        "resumen": "Un huaico ocasionado por lluvias intensas bloqueó por varias horas el kilómetro 123+100 de la Carretera Central, en el tramo Chicla–Morococha. La concesionaria Deviandes realizó labores de limpieza con maquinaria pesada y el COEN confirmó el restablecimiento del tránsito. El evento ocurrió el 6 de diciembre; la actualización fue publicada el día 7.",
+        "fuente": "Ahora, con información del COEN",
+        "url": "https://ahora.com.pe/nacional/huaico-chicla-carretera-central-transito-restablecido",
+        "periodos": [
+          "2026-12-07_2026-12-07"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "tema": "Precipitaciones · Costa centro y sur",
+        "titulo": "Prevén lloviznas del 8 al 10 de diciembre",
+        "resumen": "El Senamhi pronosticó lloviznas de ligera a moderada intensidad en Lima y sectores de la costa centro y sur entre el 8 y el 10 de diciembre. El aviso de nivel amarillo incluye viento, nubosidad, niebla y neblina próximos al litoral. Se trata de un pronóstico para los próximos días.",
+        "fuente": "Diario Oficial El Peruano, con información del Senamhi",
+        "url": "https://elperuano.pe/noticia/310487-lloviznas-en-lima-senamhi-pronostica-precipitaciones-del-martes-al-jueves",
+        "periodos": [
+          "2026-12-07_2026-12-07"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "tema": "Temperaturas · Costa y sierra",
+        "titulo": "Advierten incremento de temperatura nocturna",
+        "resumen": "El Senamhi advirtió un incremento de temperatura nocturna de moderada a extrema intensidad en la costa y la sierra entre el 7 y el 10 de diciembre. La nota también recoge la alerta por precipitaciones en el norte. Los avisos describen condiciones previstas y deben distinguirse de los daños ya registrados.",
+        "fuente": "Ahora, con información del Senamhi",
+        "url": "https://ahora.com.pe/regional/senamhi-alerta-roja-norte-calor-nocturno-diciembre-4",
+        "periodos": [
+          "2026-12-07_2026-12-07"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "titulo": "Lluvias en Piura acumulan agua equivalente a llenar hasta 150 veces el Estadio Nacional, advierte Senamhi",
+        "resumen": "Las intensas lluvias registradas en las últimas semanas en Piura han acumulado aproximadamente 33 millones de metros cúbicos de agua en la zona central de la ciudad, un volumen equivalente a llenar entre 120 y 150 veces el Estadio Nacional, informó el Servicio Nacional de Meteorología e Hidrología (Senamhi). El ingeniero Nelson Quispe, especialista en Meteorología del Senamhi, explicó que en la ciudad de Piura se han registrado entre 100 y 140",
+        "fuente": "Sin Fronteras",
+        "url": "https://diariosinfronteras.com.pe/2026/12/07/lluvias-en-piura-acumulan-agua-equivalente-a-llenar-hasta-150-veces-el-estadio-nacional-advierte-senamhi",
+        "documento": "Reporte diario de noticias Perú 2026-12-07.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-07_2026-12-07"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "titulo": "Lambayeque en emergencia por lluvias: precipitaciones desbordan canales e inundan calles en varios distritos",
+        "resumen": "Las precipitaciones afectaron gravemente las infraestructuras y viviendas, inundando el 90% de las casas en Pacora, lo que generó alarma entre los habitantes, especialmente adultos mayores. El Senamhi advierte el posible incremento de los caudales de cinco ríos.",
+        "fuente": "La República",
+        "url": "https://larepublica.pe/sociedad/2026/12/07/lambayeque-en-emergencia-por-lluvias-precipitaciones-desbordan-canales-e-inundan-calles-en-varios-distritos-356440",
+        "documento": "Reporte diario de noticias Perú 2026-12-07.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-07_2026-12-07"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "titulo": "Sensación de calor llegaría a los 38 °C en Lima durante el verano, alerta el Senamhi",
+        "resumen": "El Senamhi alertó que Lima podría registrar temperaturas de hasta 36 °C y una sensación térmica de 38 °C durante el verano de 2027, debido al Fenómeno El Niño. Además, advirtió que no se descartan lluvias de fuerte intensidad en la capital, con acumulados que podrían superar los 20 milímetros.",
+        "fuente": "RPP",
+        "url": "https://rpp.pe/lima/actualidad/fenomeno-el-nino-sensacion-de-calor-llegaria-a-los-38-0c-en-lima-durante-el-verano-alerta-el-senamhi-noticia-1721629",
+        "documento": "Reporte diario de noticias Perú 2026-12-07.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-07_2026-12-07"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "titulo": "Lambayeque: calles amanecieron anegadas tras intensas lluvias durante la madrugada",
+        "resumen": "Las precipitaciones registradas desde la noche del domingo en Chiclayo provocaron severas inundaciones en vías principales y rodearon de agua dos dependencias policiales.",
+        "fuente": "RPP",
+        "url": "https://rpp.pe/peru/lambayeque/lambayeque-calles-amanecieron-anegadas-tras-intensas-lluvias-durante-la-madrugada-noticia-1721625",
+        "documento": "Reporte diario de noticias Perú 2026-12-07.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-07_2026-12-07"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "titulo": "Piura: más de 500 familias siguen afectadas por inundaciones y lluvias en Veintiséis de Octubre",
+        "resumen": "Los vecinos de Salitral de Los Pinos aseguran que llevan más de una semana con agua acumulada en calles y viviendas. Piden motobombas, maquinaria y material de relleno para atender la emergencia.",
+        "fuente": "La República",
+        "url": "https://larepublica.pe/sociedad/2026/12/07/piura-mas-de-500-familias-siguen-afectadas-por-inundaciones-y-lluvias-en-veintiseis-de-octubre-358813",
+        "documento": "Reporte diario de noticias Perú 2026-12-07.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-07_2026-12-07"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "titulo": "Lambayeque: intensas lluvias afectan varios distritos y elevan alerta por crecida de cinco ríos",
+        "resumen": "Las lluvias de moderada a fuerte intensidad registradas en Lambayeque ocasionaron inundaciones, desbordes de canales y activación de quebradas en varios distritos. El Senamhi mantiene la vigilancia ante el posible incremento del caudal de cinco ríos de la región.",
+        "fuente": "El Comercio",
+        "url": "https://elcomercio.pe/peru/lambayeque/lambayeque-intensas-lluvias-afectan-varios-distritos-y-elevan-alerta-por-crecida-de-cinco-rios-fenomeno-el-nino-ultimas-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-07.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-07_2026-12-07"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "titulo": "Piura tendrá lluvias por la tarde y temperaturas de hasta 34 ℃ este lunes 7 de diciembre",
+        "resumen": "El Senamhi anticipa cielo nublado y precipitaciones vespertinas en las localidades incluidas en su reporte. Chulucanas llegará a 34 ℃, mientras que Salala tendrá una mínima de 10 ℃",
+        "fuente": "Infobae Perú",
+        "url": "https://www.infobae.com/peru/2026/12/07/piura-tendra-lluvias-por-la-tarde-y-temperaturas-de-hasta-34-este-lunes-7-de-diciembre",
+        "documento": "Reporte diario de noticias Perú 2026-12-07.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-07_2026-12-07"
+        ]
+      },
+      {
+        "fecha": "2026-12-07",
+        "titulo": "Piura enfrenta nuevas inundaciones tras intensas lluvias: familias vuelven a perder sus pertenencias",
+        "resumen": "A pocos días del temporal del pasado 26 de noviembre, una nueva precipitación acompañada de descargas eléctricas volvió a inundar calles y viviendas en distintos puntos de Piura y Sullana. Los vecinos intentaron proteger sus hogares mientras el agua dificultaba el tránsito y los obligaba a enfrentar nuevamente la emergencia.",
+        "fuente": "El Comercio",
+        "url": "https://elcomercio.pe/videos/pais/piura-enfrenta-nuevas-inundaciones-tras-intensas-lluvias-familias-vuelven-a-perder-sus-pertenencias-nnav-amtv-video-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-07.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-07_2026-12-07"
+        ]
+      },
+      {
+        "fecha": "2026-12-05",
+        "titulo": "Lluvias extremas en Perú: Senamhi prevé precipitaciones en estas 12 regiones hasta el 8 de diciembre",
+        "resumen": "El organismo estima lluvias de moderada a extrema intensidad desde este domingo, principalmente en Tumbes y en sectores de la costa interior de Piura y Lambayeque. Los acumulados podrían llegar hasta los 100 milímetros por día.",
+        "fuente": "La República",
+        "url": "https://larepublica.pe/sociedad/2026/12/05/lluvias-extremas-en-peru-senamhi-preve-precipitaciones-en-estas-12-regiones-hasta-el-8-de-diciembre-367070",
+        "documento": "Reporte diario de noticias Perú 2026-12-05.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-05_2026-12-05"
+        ]
+      },
+      {
+        "fecha": "2026-12-05",
+        "titulo": "Fuertes lluvias vuelven a inundar Piura y agravan situación de familias afectadas",
+        "resumen": "Las lluvias registradas ayer volvieron a complicar la situación en Piura. Desde las 4:30 p. m., las precipitaciones inundaron calles y dificultaron el tránsito de peatones y vehículos.",
+        "fuente": "Correo",
+        "url": "https://diariocorreo.pe/edicion/piura/fuertes-lluvias-vuelven-a-inundar-piura-y-agravan-situacion-de-familias-afectadas-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-05.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-05_2026-12-05"
+        ]
+      },
+      {
+        "fecha": "2026-12-05",
+        "titulo": "El Niño en el norte: Piura busca una salida al riesgo de inundaciones",
+        "resumen": "El Cenepred alertó que los suelos saturados, las zonas bajas y la falta de infraestructura pluvial mantienen expuesta a la ciudad ante acumulaciones de agua",
+        "fuente": "Infobae Perú",
+        "url": "https://www.infobae.com/peru/2026/12/05/el-nino-en-el-norte-piura-busca-una-salida-al-riesgo-de-inundaciones",
+        "documento": "Reporte diario de noticias Perú 2026-12-05.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-05_2026-12-05"
+        ]
+      },
+      {
+        "fecha": "2026-12-05",
+        "titulo": "Piura enfrenta inundaciones y avance del dengue: lluvias intensas dejan más de 2.400 damnificados",
+        "resumen": "Ayer, las acumulaciones de agua volvieron a afectar a cientos de familias en Piura. En Ignacio Merino, al menos 350 familias reportan daños. El departamento registra 13.315 casos confirmados de dengue y los especialistas advierten que las condiciones asociadas a El Niño podrían acelerar su propagación.",
+        "fuente": "El Comercio",
+        "url": "https://elcomercio.pe/peru/piura/piura-enfrenta-inundaciones-y-avance-del-dengue-lluvias-intensas-dejan-mas-de-2400-damnificados-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-05.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular prioriza afectaciones por inundaciones, con contexto sanitario.",
+        "periodos": [
+          "2026-12-05_2026-12-05"
+        ]
+      },
+      {
+        "fecha": "2026-12-04",
+        "titulo": "Lluvias intensas y desborde de río afectan viviendas, colegio y puente en Áncash",
+        "resumen": "Las precipitaciones dañaron infraestructura en Marcará. Áncash acumula 1.203 emergencias por lluvias y peligros asociados durante 2026.",
+        "fuente": "La República",
+        "url": "https://larepublica.pe/sociedad/2026/12/04/lluvias-intensas-y-desborde-de-rio-afectan-viviendas-colegio-y-puente-en-ancash-122808",
+        "documento": "Reporte diario de noticias Perú 2026-12-04.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-04_2026-12-04"
+        ]
+      },
+      {
+        "fecha": "2026-12-04",
+        "titulo": "Senamhi: el decimosexto friaje ingresará al Perú hoy 4 de diciembre y afectará estas regiones durante dos días",
+        "resumen": "El Senamhi prevé precipitaciones, descargas eléctricas, ráfagas y una reducción térmica desde la madrugada del 4 hasta la noche del 5 de diciembre en zonas amazónicas de varias regiones del país",
+        "fuente": "Infobae Perú",
+        "url": "https://www.infobae.com/peru/2026/12/03/senamhi-el-decimosexto-friaje-ingresara-al-peru-el-4-de-diciembre-y-afectara-estas-regiones-durante-dos-dias",
+        "documento": "Reporte diario de noticias Perú 2026-12-04.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-04_2026-12-04"
+        ]
+      },
+      {
+        "fecha": "2026-12-03",
+        "titulo": "Fenómeno El Niño en Perú: lluvias intensas provocan el desborde de dos ríos y causan daños en Amazonas",
+        "resumen": "El desborde del río Cachiacco, en Condorcanqui, dejó nueve viviendas inhabitables y otras 27 afectadas. Las precipitaciones también aislaron a 23 personas en Bongará por derrumbes que interrumpieron una vía vecinal.",
+        "fuente": "La República",
+        "url": "https://larepublica.pe/sociedad/2026/12/03/fenomeno-el-nino-en-peru-lluvias-intensas-provocan-desbordes-y-dejan-viviendas-inhabitables-en-amazonas-270585",
+        "documento": "Reporte diario de noticias Perú 2026-12-03.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-03_2026-12-03"
+        ]
+      },
+      {
+        "fecha": "2026-12-03",
+        "titulo": "OMM advierte que Fenómeno El Niño continuará hasta marzo de 2027 y podría extenderse hasta mayo",
+        "resumen": "La Organización Metereológica Mundial (OMM) señaló que existe un 80% de probabilidades que El Niño se extienda hasta mayo del próximo año.",
+        "fuente": "RPP",
+        "url": "https://rpp.pe/mundo/actualidad/omm-advierte-que-fenomeno-el-nino-continuara-hasta-marzo-de-2027-y-podria-extenderse-hasta-mayo-noticia-1721031",
+        "documento": "Reporte diario de noticias Perú 2026-12-03.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-03_2026-12-03"
+        ]
+      },
+      {
+        "fecha": "2026-12-03",
+        "titulo": "Lloviznas en Lima y Callao continuarán hasta el sábado 5 de diciembre, estima el Senamhi",
+        "resumen": "Estas condiciones meteorológicas se presentarían principalmente durante la noche, la madrugada y las primeras horas de la mañana",
+        "fuente": "Correo",
+        "url": "https://diariocorreo.pe/edicion/lima/lloviznas-en-lima-y-callao-continuaran-hasta-el-sabado-5-de-diciembre-segun-pronostico-del-senamhi-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-03.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-03_2026-12-03"
+        ]
+      },
+      {
+        "fecha": "2026-12-03",
+        "titulo": "Lluvias de El Niño amenazan la zona sur de Lima: se prevé acumulados de hasta 10 milímetros",
+        "resumen": "Un informe de ATV advierte que el aumento de las precipitaciones entre enero y marzo afectaría sectores de Villa El Salvador y Villa María del Triunfo, donde ya se registran aniegos y filtraciones",
+        "fuente": "Infobae Perú",
+        "url": "https://www.infobae.com/peru/2026/12/03/lluvias-de-el-nino-amenazan-la-zona-sur-de-lima-se-preve-acumulados-de-hasta-10-milimetros",
+        "documento": "Reporte diario de noticias Perú 2026-12-03.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-03_2026-12-03"
+        ]
+      },
+      {
+        "fecha": "2026-12-03",
+        "titulo": "La Universidad Nacional de Piura se inundaríapor falta de drenaje",
+        "resumen": "Detectaron 13 puntos críticos de inundación y falta de drenaje pluvial, por lo que solicitó medidas preventivas por las lluvias intensas por El Niño",
+        "fuente": "Correo",
+        "url": "https://diariocorreo.pe/edicion/piura/la-universidad-nacional-de-piura-se-inundariapor-falta-de-drenaje-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-03.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El resumen trata una amenaza meteorológica o sus impactos.",
+        "periodos": [
+          "2026-12-03_2026-12-03"
+        ]
+      },
+      {
+        "fecha": "2026-12-03",
+        "titulo": "Lluvias alcanzarán a ocho localidades de Piura hoy, 3 de diciembre, con máximas de 32 ℃, según el Senamhi",
+        "resumen": "El Senamhi anticipó precipitaciones moderadas en Lancones y lluvias ligeras en la ciudad de Piura. Chulucanas, Malacasi y localidades de la sierra también tendrán cielo nublado y probables lluvias durante la tarde",
+        "fuente": "Infobae Perú",
+        "url": "https://www.infobae.com/peru/2026/12/03/lluvias-alcanzaran-a-ocho-localidades-de-piura-hoy-3-de-diciembre-con-maximas-de-32-segun-el-senamhi",
+        "documento": "Reporte diario de noticias Perú 2026-12-03.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-03_2026-12-03"
+        ]
+      },
+      {
+        "fecha": "2026-12-03",
+        "titulo": "Arequipa: Autodema aplica restricciones y ahorro de agua ante Fenómeno El Niño",
+        "resumen": "Autodema aplica medidas de restricción y ahorro de agua en los sistemas Chili Regulado y Colca-Siguas ante un posible escenario de sequía asociado al fenómeno de El Niño, informó a Correo el especialista en Hidrología de la entidad, Valentín Orcón Zamora.",
+        "fuente": "Correo",
+        "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-autodema-aplica-restricciones-y-ahorro-de-agua-ante-fenomeno-el-nino-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-03.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-03_2026-12-03"
+        ]
+      },
+      {
+        "fecha": "2026-12-03",
+        "titulo": "Elecciones bajo amenaza de El Niño: locales de votación inundados, cambios de última hora y el riesgo de nuevas lluvias",
+        "resumen": "La segunda vuelta de las elecciones regionales se desarrollará este domingo, 6 de diciembre, en 15 departamentos del país, pero las fuertes lluvias y las altas temperaturas en Piura y Tumbes, así como el riesgo de huaicos y epidemias, a consecuencia del Fenómeno El Niño extraordinario, han causado preocupación entre las autoridades, ya que existe la posibilidad de que impidan el desplazamiento de los ciudadanos a los locales de votación.",
+        "fuente": "El Comercio",
+        "url": "https://elcomercio.pe/lima/sucesos/segunda-vuelta-electoral-en-piura-y-tumbes-reasignan-locales-de-votacion-y-sedes-alternas-ante-posibles-lluvias-intensas-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-03.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-03_2026-12-03"
+        ]
+      },
+      {
+        "fecha": "2026-12-03",
+        "titulo": "El Comercio sobrevoló zonas más golpeadas por las inundaciones en Piura: más de 10.000 afectados",
+        "resumen": "El Indeci reporta 5.323 viviendas con daños en la región desde octubre. Ante el nuevo período de lluvias de hasta extrema intensidad previsto por el Senamhi entre el 3 y el 5 de diciembre, el ministro de Defensa, Rafael Belaúnde, adelantó a El Comercio que se gestiona la incorporación de al menos 20 trasvasadoras para Piura.",
+        "fuente": "El Comercio",
+        "url": "https://elcomercio.pe/peru/piura/el-comercio-sobrevolo-zonas-mas-golpeadas-por-las-inundaciones-en-piura-mas-de-10000-afectados-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-03.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-03_2026-12-03"
+        ]
+      },
+      {
+        "fecha": "2026-12-03",
+        "titulo": "Clima hoy en Lima: Senamhi pronostica una jornada de 31 ℃ y alta sensación de calor para este 3 de diciembre",
+        "resumen": "El Senamhi anticipó una mañana nublada en la capital, seguida por intervalos de nubes dispersas. La zona este tendrá una mínima de 22℃, mientras que en el lado oeste y el Callao será de 25℃",
+        "fuente": "Infobae Perú",
+        "url": "https://www.infobae.com/peru/2026/12/03/clima-hoy-en-lima-senamhi-pronostica-una-jornada-de-31-con-nubes-dispersas-y-sensacion-de-calor",
+        "documento": "Reporte diario de noticias Perú 2026-12-03.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-03_2026-12-03"
+        ]
+      },
+      {
+        "fecha": "2026-12-03",
+        "titulo": "Decimosexto friaje del año se aproxima al Perú: fenómeno alterará drásticamente el clima en varias regiones",
+        "resumen": "El Senamhi reportó que una masa de aire frío se aproxima al territorio nacional, lo que provocará una alteración significativa en el clima de varias regiones.",
+        "fuente": "RPP",
+        "url": "https://rpp.pe/peru/actualidad/decimosexto-friaje-del-ano-se-aproxima-al-peru-fenomeno-alterara-drasticamente-el-clima-en-varias-regiones-noticia-1721022",
+        "documento": "Reporte diario de noticias Perú 2026-12-03.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-03_2026-12-03"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "Fuerte lluvia inunda un centro de salud en Piura",
+        "resumen": "La precipitación dejó entre el agua una ambulancia y mototaxis en Ignacio Escudero. En tanto, la crecida del río puso en alerta a 15 localidades de la parte baja ante el riesgo de desbordes e inundaciones. En Chulucanas, el río Yapatera arrasó algunos cultivos y, en Huancabamba, dos personas fueron rescatadas de una quebrada",
+        "fuente": "Correo",
+        "url": "https://diariocorreo.pe/edicion/piura/fuerte-lluvia-inunda-un-centro-de-salud-en-piura-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "Piura y Tumbes otra vez en riesgo: Senamhi alerta sobre lluvias de extrema intensidad y descargas eléctricas hasta el 5 de diciembre",
+        "resumen": "El Servicio Nacional de Meteorología e Hidrología del Perú (Senamhi) informó el inicio de un periodo de precipitaciones de moderada a extrema intensidad en la costa norte y la sierra. La medida responde a la emisión del aviso meteorológico N°496 de nivel rojo, el cual rige desde el 3 de diciembre hasta el 5 de diciembre.",
+        "fuente": "El Comercio",
+        "url": "https://elcomercio.pe/peru/piura/piura-y-tumbes-otra-vez-en-riesgo-senamhi-alerta-sobre-lluvias-de-extrema-intensidad-y-descargas-electricas-hasta-el-5-de-diciembre-fenomeno-el-nino-ultimas-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "Piura tendrá lluvias y temperaturas de hasta 32℃ este miércoles 2 de diciembre, según el Senamhi",
+        "resumen": "El Senamhi prevé cielo entre parcialmente nublado y nublado en las localidades evaluadas. Lancones registraría lluvias moderadas, mientras Piura, Chulucanas y Malacasi tendrían precipitaciones de menor intensidad",
+        "fuente": "Infobae Perú",
+        "url": "https://www.infobae.com/peru/2026/12/02/clima-en-piura-pronostico-de-lluvias-y-rafagas-de-viento",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "Piura: Lluvias intensas inundan la Corte Superior de Justicia y viviendas en Sullana",
+        "resumen": "Las precipitaciones continuaron durante la noche del martes y la madrugada del miércoles. Los exteriores de la Corte Superior de Justicia quedaron anegados, con más de medio metro de agua, y familias reportaron casas inundadas. Senamhi registró acumulados de hasta 73,6 mm en estaciones de la región Piura.",
+        "fuente": "Correo",
+        "url": "https://diariocorreo.pe/edicion/piura/piura-lluvias-intensas-inundan-la-corte-superior-de-justicia-y-viviendas-en-sullana-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "Senamhi: Lima tendrá una temperatura máxima de 30 ℃ y lloviznas ligera este miércoles 2 de diciembre",
+        "resumen": "El Senamhi prevé una mañana nublada en la capital, con nubes dispersas hacia el mediodía y temperaturas mínimas de 22℃ en la zona este de la capital y 25℃ en el lado oeste y el Callao",
+        "fuente": "Infobae Perú",
+        "url": "https://www.infobae.com/peru/2026/12/02/preparase-antes-de-salir-este-es-el-pronostico-del-clima-en-lima-este-2-de-diciembre",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "Oposición en diputados busca citar al ministro de Vivienda para explicar fallas de los SARE que provocaron inundaciones en Piura",
+        "resumen": "Documento pide que Mauricio Arnillas informe sobre la falta de combustible, operadores y bombas en los sistemas de drenaje. También deberá responder por las observaciones de la Contraloría y el presupuesto destinado a enfrentar el Fenómeno El Niño 2026-2027.",
+        "fuente": "La República",
+        "url": "https://larepublica.pe/politica/2026/12/02/oposicion-en-diputados-busca-citar-al-ministro-de-vivienda-para-explicar-fallas-de-los-sare-que-provocaron-inundaciones-en-piura-hnews-125154",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "Lluvias en Perú por El Niño: pronósticos SENAMHI y reporte de inundaciones en Piura y Tumbes",
+        "resumen": "Lluvias por el fenómeno de El Niño EN VIVO: revisa el pronostico de las precipitaciones e inundaciones en el norte del Perú",
+        "fuente": "El Comercio",
+        "url": "https://elcomercio.pe/peru/en-vivo-hoy-lluvias-e-inundaciones-en-piura-y-tumbes-por-el-fenomeno-el-nino-ver-pronosticos-y-reportes-del-senamhi-crecida-de-rios-huaycos-rescatados-indeci-lbposting-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "Senamhi activa alerta roja por lluvias extremas en Tumbes y Piura y advierte precipitaciones en la sierra",
+        "resumen": "Las lluvias estarán acompañadas de descargas eléctricas y ráfagas de viento que alcanzarían velocidades cercanas a los 45 kilómetros por hora",
+        "fuente": "Infobae Perú",
+        "url": "https://www.infobae.com/peru/2026/12/02/senamhi-activa-alerta-roja-por-lluvias-extremas-en-tumbes-y-piura-y-advierte-precipitaciones-en-la-sierra",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "El Niño: ¿qué anticipan los 143 litros de lluvia por m2 registrados en Piura sobre el verano que se aproxima?",
+        "resumen": "La ciudad norteña registró 143 milímetros de lluvia en menos de 24 horas, superando todos sus récords de noviembre. Matt Nieto, especialista en meteorología del Senamhi, explica cómo evolucionarán las precipitaciones en los próximos meses y advierte sobre el potencial de activación de quebradas.",
+        "fuente": "El Comercio",
+        "url": "https://elcomercio.pe/peru/el-nino-que-anticipan-los-143-litros-de-lluvia-por-m2-registrados-en-piura-sobre-el-verano-que-se-aproxima-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "La Libertad se prepara para afrontar lluvias intensas",
+        "resumen": "El Servicio Nacional de Meteorología e Hidrología (Senamhi) informó que La Libertad estaría expuesta a la llegada de lluvias intensas en los próximos días, lo que podría originar aniegos e inundaciones. Ante esto, las autoridades anunciaron el despliegue de maquinaria y equipos para afrontar estas precipitaciones.",
+        "fuente": "Correo",
+        "url": "https://diariocorreo.pe/edicion/la-libertad/la-libertad-se-prepara-para-afrontar-lluvias-intensas-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "Arequipa: Chilcaymarca pide priorizar proyecto de riego ante Fenómeno El Niño",
+        "resumen": "El distrito de Chilcaymarca podría afrontar una sequía el próximo año a causa del Fenómeno El Niño (FEN), lo que preocupa a la población debido a que la agricultura local se realiza en una sola campaña anual.",
+        "fuente": "Correo",
+        "url": "https://diariocorreo.pe/edicion/arequipa/arequipa-chilcaymarca-pide-priorizar-proyecto-de-riego-ante-fenomeno-el-nino-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "La Libertad: Río se desborda y afecta 2 km de carretera en Lucma",
+        "resumen": "Las lluvias intensas que caen en la sierra de La Libertad desbordaron un río y afectaron dos kilómetros de carretera a la altura de la quebrada El Espino, ubicada en la localidad de Simbrón, distrito de Lucma, provincia de Gran Chimú.",
+        "fuente": "Correo",
+        "url": "https://diariocorreo.pe/edicion/la-libertad/la-libertad-rio-se-desborda-y-afecta-2-km-de-carretera-en-lucma-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El resumen trata una amenaza meteorológica o sus impactos.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "¿Por qué Piura no logra evacuar las tormentas intensas y las cuencas ciegas agravan las inundaciones por precipitaciones?",
+        "resumen": "Barrios ubicados en depresiones acumularon agua durante más de 24 horas, mientras motobombas evacuaban el caudal y familias buscaban refugio en Los Algarrobos",
+        "fuente": "Infobae Perú",
+        "url": "https://www.infobae.com/peru/2026/12/02/por-que-piura-no-logra-evacuar-las-tormentas-intensas-y-las-cuencas-ciegas-agravan-las-inundaciones-por-precipitaciones",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "Senamhi advierte incremento de temperaturas nocturnas en la costa y sierra hasta el 6 de diciembre",
+        "resumen": "El incremento de las temperaturas tendrá una intensidad de moderada a extrema en distintas zonas del territorio nacional",
+        "fuente": "Infobae Perú",
+        "url": "https://www.infobae.com/peru/2026/12/02/senamhi-advierte-incremento-de-temperaturas-nocturnas-en-la-costa-y-sierra-hasta-el-6-de-diciembre",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "La región Junín en alerta por deslizamientos que bloquean carreteras",
+        "resumen": "Tras el huaico en la carretera de Socos, Defensa Civil advirtió que otros sectores vulnerables se encuentran en la ruta Tarma-Chanchamayo-Satipo, especialmente en Marankiari y el túnel La Virgen, donde los bloqueos y deslizamientos son recurrentes durante las lluvias.",
+        "fuente": "Correo",
+        "url": "https://diariocorreo.pe/edicion/huancayo/la-region-junin-en-alerta-por-deslizamientos-en-carreteras-noticia",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "Senamhi emite nueva alerta roja en Piura y Tumbes por lluvias “de moderada a extrema intensidad”",
+        "resumen": "Las precipitaciones estarán acompañadas de descargas eléctricas y ráfagas de viento con velocidades cercanas a los 45 km/h. El Senamhi advirtió que podrían registrarse acumulados de lluvia de hasta 80 mm/día en la costa norte.",
+        "fuente": "RPP",
+        "url": "https://rpp.pe/peru/actualidad/senamhi-emite-nueva-alerta-roja-en-piura-y-tumbes-por-lluvias-de-moderada-a-extrema-intensidad-noticia-1720843",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      },
+      {
+        "fecha": "2026-12-02",
+        "titulo": "SENAMHI: Pronóstico del clima hoy miércoles 02 de diciembre 2026",
+        "resumen": "Consulta el pronóstico del clima hoy en Lima y ciudades del Perú: temperatura actual, sensación térmica, radiación UV, probabilidad de lluvia y reporte oficial del Senamhi actualizado.",
+        "fuente": "RPP",
+        "url": "https://rpp.pe/peru/actualidad/senamhi-pronostico-del-clima-hoy-miercoles-02-de-diciembre-2026-noticia-1720842",
+        "documento": "Reporte diario de noticias Perú 2026-12-02.pdf",
+        "tema": "Eventos meteorológicos",
+        "clasificacion_motivo": "El titular trata un evento meteorológico, aviso o afectación asociada.",
+        "periodos": [
+          "2026-12-02_2026-12-02"
+        ]
+      }
+    ],
+    "reportes": [],
+    "periodos": [
+      {
+        "id": "2026-12-07_2026-12-07",
+        "label": "07/12/2026",
+        "pdf": "Reporte_diario_2026-12-07.pdf"
+      },
+      {
+        "id": "2026-12-05_2026-12-05",
+        "label": "05/12/2026",
+        "pdf": "Reporte_diario_2026-12-05.pdf"
+      },
+      {
+        "id": "2026-12-04_2026-12-04",
+        "label": "04/12/2026",
+        "pdf": "Reporte_diario_2026-12-04.pdf"
+      },
+      {
+        "id": "2026-12-03_2026-12-03",
+        "label": "03/12/2026",
+        "pdf": "Reporte_diario_2026-12-03.pdf"
+      },
+      {
+        "id": "2026-12-02_2026-12-02",
+        "label": "02/12/2026",
+        "pdf": "Reporte_diario_2026-12-02.pdf"
+      }
+    ]
+  }
+}
