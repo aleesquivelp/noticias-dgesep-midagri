@@ -8,7 +8,7 @@ UPDATED = datetime.now(timezone(timedelta(hours=-5))).strftime('%d/%m/%Y · %H:%
 
 ROOT = Path(__file__).resolve().parent
 SECCIONES = {
-    'cultivos': ('Noticias de cultivos', 'Resumen semanal de producción, precios, abastecimiento y comercio agrícola.', 'Semanal'),
+    'cultivos': ('Desempeño de cultivos', 'Resumen semanal de producción, precios, abastecimiento y comercio agrícola.', 'Semanal'),
     'midagri': ('Sector MIDAGRI', 'Resumen semanal de acciones, programas y entidades del sector agrario.', 'Semanal'),
     'fen': ('FEN y eventos meteorológicos', 'Seguimiento diario de bloqueos de carreteras, huaicos, precipitaciones, granizadas, nevadas y temperaturas máximas.', 'Diario'),
 }
@@ -33,7 +33,7 @@ def generate():
         previews=''.join(f'<li>{e(n["titulo"])}</li>' for n in notes[:3])
         summary=f'<ul class="titulares">{previews}</ul>' if notes else '<p class="pendiente">Sin reporte diario incorporado. Pendiente de revisión y publicación.</p>'
         cards += f'<a class="seccion" href="{key}.html"><div class="tarjeta-top"><span class="etiqueta">{e(freq)}</span><span class="numero">0{number}</span></div><h2>{e(title)}</h2><p>{e(desc)}</p><span class="cobertura">{e(section["periodo"])}</span>{summary}<span class="acceso">Consultar resumen {freq.lower()} <span aria-hidden="true">→</span></span></a>'
-    (ROOT/'index.html').write_text(shell('Inicio', f'<section class="intro"><span class="etiqueta">Repositorio de noticias</span><h1>Información para seguir el sector agrario</h1><p>Consulta los reportes de cultivos, las novedades del sector MIDAGRI y el seguimiento de eventos meteorológicos.</p></section><nav class="secciones" aria-label="Secciones de noticias">{cards}</nav>'), encoding='utf-8')
+    (ROOT/'index.html').write_text(shell('Inicio', f'<section class="intro"><span class="etiqueta">Repositorio de noticias</span><h1>Información relevante para el seguimiento del sector agrícola</h1><p>Consulta los reportes de cultivos, las novedades del sector MIDAGRI y el seguimiento de eventos meteorológicos.</p></section><nav class="secciones" aria-label="Secciones de noticias">{cards}</nav>'), encoding='utf-8')
     for key,(title,desc,freq) in SECCIONES.items():
         section = data[key]
         notes = sorted(section['noticias'], key=lambda n: date.fromisoformat(n['fecha']), reverse=True)
@@ -65,3 +65,4 @@ def generate():
 
 if __name__ == '__main__':
     generate()
+

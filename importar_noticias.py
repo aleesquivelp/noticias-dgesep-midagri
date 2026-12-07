@@ -101,7 +101,14 @@ def main():
     if options.json:records.extend(json.loads(Path(options.json).read_text(encoding='utf-8')))
     audit,pending=import_records(records,data)
     datafile.write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
-    (ROOT/'clasificacion.json').write_text(json.dumps(audit,ensure_ascii=False,indent=2),encoding='utf-8')
-    (ROOT/'pendientes_revision.json').write_text(json.dumps(pending,ensure_ascii=False,indent=2),encoding='utf-8')
+    for filename,items in [('clasificacion.json',audit),('pendientes_revision.json',pending)]:
+        target=ROOT/filename
+        previous=json.loads(target.read_text(encoding='utf-8')) if target.exists() else []
+        merged={canonical(n.get('url','')) or n.get('titulo',''):n for n in previous}
+        merged.update({canonical(n.get('url','')) or n.get('titulo',''):n for n in items})
+        if filename=='pendientes_revision.json':
+            approved={canonical(n['url']) for key in ['cultivos','midagri','fen'] for n in data[key]['noticias']}
+            merged={k:v for k,v in merged.items() if k not in approved}
+        target.write_text(json.dumps(list(merged.values()),ensure_ascii=False,indent=2),encoding='utf-8')
     print(f'{len(records)} notas procesadas; {len(pending)} pendientes de revisión.')
 if __name__=='__main__':main()
