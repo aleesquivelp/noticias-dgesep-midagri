@@ -8,6 +8,7 @@ on:
       - 'importar_noticias.py'
       - 'generar_portal.py'
       - 'estilos.css'
+      - '*.js'
       - '.github/workflows/importar-noticias.yml'
   workflow_dispatch:
 permissions:
@@ -32,7 +33,7 @@ jobs:
           python importar_noticias.py
           python generar_portal.py
           mkdir -p _sitio
-          python -c "from pathlib import Path; import shutil; [shutil.copy2(p, Path('_sitio')/p.name) for p in Path('.').iterdir() if p.is_file() and p.suffix in ['.html','.css','.png','.pdf']]"
+          python -c "from pathlib import Path; import shutil; [shutil.copy2(p, Path('_sitio')/p.name) for p in Path('.').iterdir() if p.is_file() and p.suffix in ['.html','.css','.png','.pdf','.js']]"
       - uses: actions/upload-artifact@v4
         with:
           name: revision-clasificacion
