@@ -46,7 +46,7 @@ document.addEventListener('DOMContentLoaded', () => {
     try {
       const doc=new window.jspdf.jsPDF({orientation:'landscape',unit:'mm',format:'a4'});
       doc.setProperties({title:'Reporte institucional de noticias - '+config.titulo,author:'DGESEP-DEIA',subject:`${start.value} al ${end.value}`});
-      const fix=text=>String(text).replace(/℃/g,'°C').replace(/[\u2011\u2013\u2014]/g,'-').replace(/\u2026/g,'...').replace(/[\u{1F300}-\u{1FAFF}]/gu,'');
+      const fix=text=>String(text).replace(/℃/g,'°C').replace(/[\u2011\u2013\u2014\u2212]/g,'-').replace(/\u2026/g,'...').replace(/[\u{1F300}-\u{1FAFF}]/gu,'');
       const header=()=>{
         doc.setTextColor(23,63,53);doc.setFont('helvetica','bold');doc.setFontSize(17);
         doc.text('Reporte institucional de noticias',14,17);
@@ -86,3 +86,4 @@ document.addEventListener('DOMContentLoaded', () => {
   });
   apply();
 });
+
