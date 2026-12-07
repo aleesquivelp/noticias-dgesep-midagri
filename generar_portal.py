@@ -2,6 +2,7 @@
 from pathlib import Path
 import json
 import base64
+import hashlib
 from html import escape as e
 from datetime import date, datetime, timezone, timedelta
 
@@ -24,6 +25,7 @@ def shell(title, body):
 <div class="actualizacion">Última actualización del portal: <strong>{UPDATED}</strong> · Hora de Lima</div><main>{body}</main><footer><strong>Elaborado por DGESEP-DEIA</strong><br>Seguimiento de noticias del sector agrario</footer></body></html>'''
 
 def generate():
+    jsver=hashlib.sha256((ROOT/'reporte-interactivo.js').read_bytes()).hexdigest()[:12]
     datafile=ROOT/'datos/noticias.json'
     if not datafile.exists():datafile=ROOT/'noticias.json'
     data = json.loads(datafile.read_text(encoding='utf-8'))
@@ -61,7 +63,7 @@ def generate():
         if section.get('periodos'):
             downloads=''.join(f'<li><a href="{e(p["pdf"])}" download>PDF original · {e(p["label"])}</a></li>' for p in section['periodos'])
             archive_html+=f'<details class="archivo"><summary>Reportes originales por periodo</summary><ul>{downloads}</ul></details>'
-        selector+=f'<script type="application/json" id="datos-reporte">{payload}</script><script defer src="jspdf.umd.min.js"></script><script defer src="jspdf.plugin.autotable.min.js"></script><script defer src="reporte-interactivo.js"></script>'
+        selector+=f'<script type="application/json" id="datos-reporte">{payload}</script><script defer src="jspdf.umd.min.js"></script><script defer src="jspdf.plugin.autotable.min.js"></script><script defer src="reporte-interactivo.js?v={jsver}"></script>'
         body = f'<a class="boton inicio" href="index.html">← Inicio</a><section class="intro"><span class="etiqueta">{e(freq)}</span><h1>{e(title)}</h1><p>{e(desc)}</p><p class="periodo">{e(section["periodo"])}</p>{extra}</section>{selector}<section class="noticias" aria-label="Noticias ordenadas de más reciente a más antigua">{rows}</section>{archive_html}<a class="boton inicio" href="index.html">← Volver al inicio</a>'
         (ROOT/f'{key}.html').write_text(shell(title, body), encoding='utf-8')
     print('Portal generado: inicio y tres secciones.')
