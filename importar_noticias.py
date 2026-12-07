@@ -21,6 +21,7 @@ def classify(n):
     explicit=n.get('seccion','')
     if explicit in ['cultivos','midagri','fen']:return explicit,'Sección indicada expresamente en el HTML.'
     title=normal(n['titulo']); text=title+' '+normal(n['resumen'])
+    if re.search(CROPS,normal(n.get('tema',''))):return 'cultivos','El HTML identifica expresamente un cultivo en su tema.'
     if 'inundaciones' in title and re.search(r'damnificados|familias afectadas',title):return 'fen','El titular prioriza afectaciones por inundaciones, con contexto sanitario.'
     if re.search(OUTSIDE,title):return 'revision','Tema laboral, sanitario, político o de ayudas: requiere revisión de pertinencia.'
     if re.search(CROPS,title):return 'cultivos','El titular identifica un cultivo como asunto principal.'
