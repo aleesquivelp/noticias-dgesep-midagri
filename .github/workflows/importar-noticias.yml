@@ -2,14 +2,7 @@ name: Importar HTML y publicar noticias
 on:
   push:
     branches: [main]
-    paths:
-      - 'entradas/**/*.html'
-      - 'noticias.json'
-      - 'importar_noticias.py'
-      - 'generar_portal.py'
-      - 'estilos.css'
-      - '*.js'
-      - '.github/workflows/importar-noticias.yml'
+    paths: ['entradas/**/*.html', 'noticias.json', 'importar_noticias.py', 'generar_portal.py', 'estilos.css', '*.js', '.github/workflows/importar-noticias.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -28,7 +21,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - name: Clasificar HTML y generar portal
+      - name: Clasificar y generar
         run: |
           python importar_noticias.py
           python generar_portal.py
@@ -43,7 +36,10 @@ jobs:
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
+          name: portal-noticias-${{ github.run_id }}-${{ github.run_attempt }}
           path: _sitio
-      - name: Publicar
-        id: deployment
-        uses: actions/deploy-pages@v4
+      - name: Esperar disponibilidad del artefacto
+        run: sleep 10
+      - uses: actions/deploy-pages@v4
+        with:
+          artifact_name: portal-noticias-${{ github.run_id }}-${{ github.run_attempt }}
