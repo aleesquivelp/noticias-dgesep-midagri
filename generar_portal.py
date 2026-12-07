@@ -18,11 +18,12 @@ CULTIVOS = 'Limón, arroz, papa, cebolla, ajo, zanahoria, tomate, choclo, camote
 
 def shell(title, body):
     asset='assets/' if (ROOT/'assets').exists() else ''
+    cssver=hashlib.sha256((ROOT/asset/'estilos.css').read_bytes()).hexdigest()[:12]
     return f'''<!doctype html>
 <html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>{e(title)} | Noticias agropecuarias</title><link rel="stylesheet" href="{asset}estilos.css"></head>
-<body><div class="franja">Ministerio de Desarrollo Agrario y Riego <span>Perú</span></div><header class="cabecera"><a class="marca" href="index.html"><span>DGESEP · DEIA</span>Noticias agropecuarias</a><img src="{asset}logo_midagri.png" alt="Ministerio de Desarrollo Agrario y Riego"></header>
-<div class="actualizacion">Última actualización del portal: <strong>{UPDATED}</strong> · Hora de Lima</div><main>{body}</main><footer><strong>Elaborado por DGESEP-DEIA</strong><br>Seguimiento de noticias del sector agrario</footer></body></html>'''
+<title>{e(title)} | Noticias agropecuarias</title><link rel="stylesheet" href="{asset}estilos.css?v={cssver}"></head>
+<body><header class="cabecera"><div class="actualizacion"><span>Última actualización</span><strong>{UPDATED}</strong><small>Hora de Lima</small></div><img src="{asset}logo_midagri.png" alt="Ministerio de Desarrollo Agrario y Riego"></header>
+<main>{body}</main><footer><strong>Elaborado por DGESEP-DEIA</strong><br>Seguimiento de noticias del sector agrario</footer></body></html>'''
 
 def generate():
     jsver=hashlib.sha256((ROOT/'reporte-interactivo.js').read_bytes()).hexdigest()[:12]
@@ -36,7 +37,7 @@ def generate():
         notes=sorted(section['noticias'],key=lambda n:n['fecha'],reverse=True)
         previews=''.join(f'<li>{e(n["titulo"])}</li>' for n in notes[:3])
         summary=f'<ul class="titulares">{previews}</ul>' if notes else '<p class="pendiente">Sin reporte diario incorporado. Pendiente de revisión y publicación.</p>'
-        cards += f'<a class="seccion" href="{key}.html"><div class="tarjeta-top"><span class="etiqueta">{e(freq)}</span><span class="numero">0{number}</span></div><h2>{e(title)}</h2><p>{e(desc)}</p><span class="cobertura">{e(section["periodo"])}</span>{summary}<span class="acceso">Consultar resumen {freq.lower()} <span aria-hidden="true">→</span></span></a>'
+        cards += f'<a class="seccion" href="{key}.html"><div class="tarjeta-top"><span class="numero">0{number}</span></div><h2>{e(title)}</h2><p>{e(desc)}</p><span class="cobertura">{e(section["periodo"])}</span>{summary}<span class="acceso">Consultar resumen {freq.lower()} <span aria-hidden="true">→</span></span></a>'
     (ROOT/'index.html').write_text(shell('Inicio', f'<section class="intro"><span class="etiqueta">Repositorio de noticias</span><h1>Información relevante para el seguimiento del sector agrícola</h1><p>Consulta diariamente el desempeño de cultivos, las novedades del sector MIDAGRI y los eventos meteorológicos. Filtra por fechas y palabras clave para descargar tu reporte.</p></section><nav class="secciones" aria-label="Secciones de noticias">{cards}</nav>'), encoding='utf-8')
     for key,(title,desc,freq) in SECCIONES.items():
         section = data[key]
